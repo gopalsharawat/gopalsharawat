@@ -25,7 +25,7 @@ Chemical engineering undergraduate working at the intersection of **clean energy
 
 | Parameter | Value |
 |:--|:--|
-| **Name** | Gopal Krishna Sherawat |
+| **Name** | Gopal Krishna Sharawat |
 | **Discipline** | Chemical Engineering (2nd year) |
 | **Institution** | BIET Davangere, India |
 | **Core Interest** | Green Hydrogen Production |
