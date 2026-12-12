@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06202b,100:077b8a&height=140&section=header&text=Gopal%20Krishna%20Sherawat&fontSize=38&fontColor=e8fff8&animation=twinkling&fontAlignY=45&desc=B.E.%20Chemical%20Engineering%20%7C%20BIET%20Davangere&descSize=15&descColor=9fe8d5&descAlignY=72" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06202b,100:077b8a&height=140&section=header&text=Gopal%20Krishna%20Sharawat&fontSize=38&fontColor=e8fff8&animation=twinkling&fontAlignY=45&desc=B.E.%20Chemical%20Engineering%20%7C%20BIET%20Davangere&descSize=15&descColor=9fe8d5&descAlignY=72" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=900&color=3DDC97&center=true&vCenter=true&width=700&lines=2H%E2%82%82O+%E2%9F%B6+2H%E2%82%82+%2B+O%E2%82%82+%E2%9A%A1;Green+Hydrogen+%E2%80%A2+Process+Engineering;Material+%26+Energy+Balances+%E2%80%A2+Python;Learning+by+doing.+Building+a+cleaner+future.+%F0%9F%8C%B1" alt="Typing SVG" />
